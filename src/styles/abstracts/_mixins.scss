@@ -12,3 +12,8 @@
     @error "Unknown breakpoint: #{$breakpoint}";
   }
 }
+
+@mixin box-shadow($x: 2px, $y: 2px, $blur: 4px){
+  box-shadow: $x $y $blur rgb(68, 68, 68);
+}
+

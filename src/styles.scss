@@ -11,3 +11,9 @@
     width: 70%;
   }
 }
+
+@each $item in $shadow-size {
+  .shadow-#{$item}{
+    @include box-shadow($x: $item, $y: $item, $blur: $item,)
+  }
+}
