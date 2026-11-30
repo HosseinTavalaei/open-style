@@ -14,6 +14,6 @@
 
 @each $size, $val in $shadow-size {
   .shadow-#{$size}{
-    @include box-shadow($x: $val, $y: $val, $blur: $val)
+    @include box-shadow($x: $val, $y: $val, $blur: $val);
   }
 }

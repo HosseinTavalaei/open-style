@@ -14,6 +14,6 @@
 }
 
 @mixin box-shadow($x: 2px, $y: 2px, $blur: 4px){
-  box-shadow: $x $y $blur rgba(68, 68, 68, 0.9);
+  box-shadow: $x $y $blur rgba(68, 68, 68, 0.25);
 }
 
