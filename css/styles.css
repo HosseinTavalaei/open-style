@@ -11,3 +11,15 @@
     width: 70%;
   }
 }
+
+.shadow-small {
+  box-shadow: 2px 2px 2px rgb(68, 68, 68);
+}
+
+.shadow-medium {
+  box-shadow: 4px 4px 4px rgb(68, 68, 68);
+}
+
+.shadow-large {
+  box-shadow: 6px 6px 6px rgb(68, 68, 68);
+}
