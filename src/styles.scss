@@ -1,3 +1,4 @@
+@use 'sass:map';
 @use './styles/abstracts' as *;
 
 .container {
@@ -15,5 +16,11 @@
 @each $size, $val in $shadow-size {
   .shadow-#{$size}{
     @include box-shadow($x: $val, $y: $val, $blur: $val);
+  }
+}
+
+@each $color in map.keys($colors) {
+  .btn-#{$color}{
+    @include button-variant($color);
   }
 }

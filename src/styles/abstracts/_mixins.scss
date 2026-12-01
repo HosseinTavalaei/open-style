@@ -1,5 +1,6 @@
-@use 'sass:map';
-@use './variables';
+@use "sass:map";
+@use "sass:color";
+@use "./variables";
 
 @mixin responsive($breakpoint) {
   @if map.has-key(variables.$breakpoints, $breakpoint) {
@@ -13,7 +14,22 @@
   }
 }
 
-@mixin box-shadow($x: 2px, $y: 2px, $blur: 4px){
+@mixin box-shadow($x: 2px, $y: 2px, $blur: 4px) {
   box-shadow: $x $y $blur rgba(68, 68, 68, 0.25);
 }
 
+@mixin button-variant($type) {
+  @if map.has-key(variables.$colors, $type) {
+    $background: map.get(variables.$colors, $type);
+
+    background-color: $background;
+    color: #fff;
+    border-radius: 6px;
+    padding: 6px;
+    &:hover {
+      background-color: color.adjust($background, $lightness: 10%);
+    }
+  } @else {
+    @error "Unknown button type: #{$type}";
+  }
+}

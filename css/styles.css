@@ -13,13 +13,43 @@
 }
 
 .shadow-small {
-  box-shadow: 2px 2px 2px rgb(68, 68, 68);
+  box-shadow: 2px 2px 2px rgba(68, 68, 68, 0.25);
 }
 
 .shadow-medium {
-  box-shadow: 4px 4px 4px rgb(68, 68, 68);
+  box-shadow: 4px 4px 4px rgba(68, 68, 68, 0.25);
 }
 
 .shadow-large {
-  box-shadow: 6px 6px 6px rgb(68, 68, 68);
+  box-shadow: 6px 6px 6px rgba(68, 68, 68, 0.25);
+}
+
+.btn-primary {
+  background-color: #1D4ED8;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px;
+}
+.btn-primary:hover {
+  background-color: rgb(26.0120048019%, 42.7963185274%, 90.0664265706%);
+}
+
+.btn-secondary {
+  background-color: #6D28D9;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px;
+}
+.btn-secondary:hover {
+  background-color: rgb(54.2866000155%, 32.6823219406%, 88.1019917849%);
+}
+
+.btn-danger {
+  background-color: #B91C1C;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px;
+}
+.btn-danger:hover {
+  background-color: rgb(87.3184203259%, 16.2109914388%, 16.2109914388%);
 }
