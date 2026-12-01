@@ -16,3 +16,14 @@ $colors: (
   danger: #B91C1C
 );
 
+$spacing-unit: 4px;
+
+$directions: (
+  t: "top",
+  r: "right",
+  b: "bottom",
+  l: "left"
+);
+
+$allowed-spacing-properties: ("margin", "padding");
+

@@ -1,5 +1,6 @@
 @use "sass:map";
 @use "sass:color";
+@use 'sass:list';
 @use "./variables";
 
 @mixin responsive($breakpoint) {
@@ -32,4 +33,27 @@
   } @else {
     @error "Unknown button type: #{$type}";
   }
+}
+
+
+@mixin generate-spacing ($property, $prefix, $steps: 5){
+    @if list.index(variables.$allowed-spacing-properties, $property) == null {
+    @error "Unknown spacing property: #{$property}. Use margin or padding.";
+  }
+
+    @for $step from 0 through $steps {
+      .#{$prefix}-#{$step}{
+        #{$property}: variables.$spacing-unit * $step;
+      }
+    }
+
+    @each $dir, $val in variables.$directions {
+      @for $step from 0 through $steps {
+        .#{$prefix}#{$dir}-#{$step}{
+          #{$property}-#{$val}: variables.$spacing-unit * $step;
+        }
+      }
+    }
+
+  
 }

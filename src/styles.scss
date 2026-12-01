@@ -24,3 +24,6 @@
     @include button-variant($color);
   }
 }
+
+@include generate-spacing(margin, m);
+@include generate-spacing(padding, p);
