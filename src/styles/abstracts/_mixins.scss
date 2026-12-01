@@ -1,6 +1,6 @@
 @use "sass:map";
 @use "sass:color";
-@use 'sass:list';
+@use "sass:list";
 @use "./variables";
 
 @mixin responsive($breakpoint) {
@@ -35,25 +35,40 @@
   }
 }
 
-
-@mixin generate-spacing ($property, $prefix, $steps: 5){
-    @if list.index(variables.$allowed-spacing-properties, $property) == null {
+@mixin generate-spacing($property, $prefix, $steps: 5, $breakpoint: null) {
+  @if list.index(variables.$allowed-spacing-properties, $property) == null {
     @error "Unknown spacing property: #{$property}. Use margin or padding.";
   }
-
-    @for $step from 0 through $steps {
-      .#{$prefix}-#{$step}{
-        #{$property}: variables.$spacing-unit * $step;
-      }
-    }
-
-    @each $dir, $val in variables.$directions {
-      @for $step from 0 through $steps {
-        .#{$prefix}#{$dir}-#{$step}{
-          #{$property}-#{$val}: variables.$spacing-unit * $step;
-        }
-      }
-    }
-
   
+  $suffix: "";
+
+  @if $breakpoint != null {
+    @if not map.has-key(variables.$breakpoints, $breakpoint) {
+      @error "Unknown breakpoint: #{$breakpoint}";
+    }
+
+    $suffix: "#{$breakpoint}-";
+  }
+
+  @for $step from 0 through $steps {
+    .#{$prefix}-#{$suffix}#{$step} {
+      #{$property}: variables.$spacing-unit * $step;
+    }
+  }
+
+  @each $dir, $val in variables.$directions {
+    @for $step from 0 through $steps {
+      .#{$prefix}#{$dir}-#{$suffix}#{$step} {
+        #{$property}-#{$val}: variables.$spacing-unit * $step;
+      }
+    }
+  }
+}
+
+@mixin generate-responsive-spacing($property, $prefix, $steps: 5) {
+  @each $prop in map.keys(variables.$breakpoints) {
+    @include responsive($prop) {
+      @include generate-spacing($property, $prefix, $steps, $prop);
+    }
+  }
 }

@@ -24,6 +24,8 @@
     @include button-variant($color);
   }
 }
-
 @include generate-spacing(margin, m);
 @include generate-spacing(padding, p);
+
+@include generate-responsive-spacing(margin, m);
+@include generate-responsive-spacing(padding, p);
