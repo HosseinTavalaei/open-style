@@ -27,3 +27,52 @@ $directions: (
 
 $allowed-spacing-properties: ("margin", "padding");
 
+
+$flex-utilities: (
+  display: (
+    prefix: d,
+    values: (
+      flex: flex,
+      inline-flex: inline-flex
+    )
+  ),
+  justify-content: (
+    prefix: justify,
+    values: (
+      start: flex-start,
+      center: center,
+      end: flex-end,
+      between: space-between,
+      around: space-around,
+      evenly: space-evenly
+    )
+  ),
+  flex-direction: (
+    prefix: flex,
+    values: (
+      row: row,
+      column: column,
+      row-reverse: row-reverse,
+      column-reverse: column-reverse,
+    )
+  ),
+  align-items: (
+    prefix: align,
+    values: (
+      start: flex-start,
+      end: flex-end,
+      center: center,
+      stretch: stretch,
+      baseline: baseline
+    )
+  ),
+
+  flex-wrap: (
+    prefix: flex,
+    values: (
+      wrap: wrap,
+      nowrap: nowrap,
+      wrap-reverse: wrap-reverse
+    )
+  )
+);

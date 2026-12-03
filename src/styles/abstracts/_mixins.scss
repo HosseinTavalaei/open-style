@@ -72,3 +72,37 @@
     }
   }
 }
+
+@mixin generate-flex-utilities($breakpoint: null) {
+
+  $breakpoint-suffix: "";
+
+  @if($breakpoint != null){
+    @if( not map.has-key(variables.$breakpoints, $breakpoint)){
+      @error "Unknown breakpoint : #{$breakpoint}";
+    }
+
+    $breakpoint-suffix: "#{$breakpoint}-";
+
+  }
+
+  
+  @each $prop, $config in variables.$flex-utilities {
+    $prefix: map.get($config, prefix);
+    $values: map.get($config, values);
+
+    @each $suffix, $value in $values {
+      .#{$prefix}-#{$breakpoint-suffix}#{$suffix} {
+        #{$prop}: $value;
+      }
+    }
+  }
+}
+
+@mixin generate-responsive-flex-utilities(){
+  @each $prop in map.keys(variables.$breakpoints){
+    @include responsive($prop){
+      @include generate-flex-utilities($prop);
+    }
+  }
+}

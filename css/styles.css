@@ -846,3 +846,269 @@
     padding-left: 20px;
   }
 }
+.d-flex {
+  display: flex;
+}
+
+.d-inline-flex {
+  display: inline-flex;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.flex-column-reverse {
+  flex-direction: column-reverse;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-stretch {
+  align-items: stretch;
+}
+
+.align-baseline {
+  align-items: baseline;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+.flex-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+
+@media (min-width: 576px) {
+  .d-mobile-flex {
+    display: flex;
+  }
+  .d-mobile-inline-flex {
+    display: inline-flex;
+  }
+  .justify-mobile-start {
+    justify-content: flex-start;
+  }
+  .justify-mobile-center {
+    justify-content: center;
+  }
+  .justify-mobile-end {
+    justify-content: flex-end;
+  }
+  .justify-mobile-between {
+    justify-content: space-between;
+  }
+  .justify-mobile-around {
+    justify-content: space-around;
+  }
+  .justify-mobile-evenly {
+    justify-content: space-evenly;
+  }
+  .flex-mobile-row {
+    flex-direction: row;
+  }
+  .flex-mobile-column {
+    flex-direction: column;
+  }
+  .flex-mobile-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .flex-mobile-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .align-mobile-start {
+    align-items: flex-start;
+  }
+  .align-mobile-end {
+    align-items: flex-end;
+  }
+  .align-mobile-center {
+    align-items: center;
+  }
+  .align-mobile-stretch {
+    align-items: stretch;
+  }
+  .align-mobile-baseline {
+    align-items: baseline;
+  }
+  .flex-mobile-wrap {
+    flex-wrap: wrap;
+  }
+  .flex-mobile-nowrap {
+    flex-wrap: nowrap;
+  }
+  .flex-mobile-wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+}
+@media (min-width: 768px) {
+  .d-tablet-flex {
+    display: flex;
+  }
+  .d-tablet-inline-flex {
+    display: inline-flex;
+  }
+  .justify-tablet-start {
+    justify-content: flex-start;
+  }
+  .justify-tablet-center {
+    justify-content: center;
+  }
+  .justify-tablet-end {
+    justify-content: flex-end;
+  }
+  .justify-tablet-between {
+    justify-content: space-between;
+  }
+  .justify-tablet-around {
+    justify-content: space-around;
+  }
+  .justify-tablet-evenly {
+    justify-content: space-evenly;
+  }
+  .flex-tablet-row {
+    flex-direction: row;
+  }
+  .flex-tablet-column {
+    flex-direction: column;
+  }
+  .flex-tablet-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .flex-tablet-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .align-tablet-start {
+    align-items: flex-start;
+  }
+  .align-tablet-end {
+    align-items: flex-end;
+  }
+  .align-tablet-center {
+    align-items: center;
+  }
+  .align-tablet-stretch {
+    align-items: stretch;
+  }
+  .align-tablet-baseline {
+    align-items: baseline;
+  }
+  .flex-tablet-wrap {
+    flex-wrap: wrap;
+  }
+  .flex-tablet-nowrap {
+    flex-wrap: nowrap;
+  }
+  .flex-tablet-wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+}
+@media (min-width: 1200px) {
+  .d-desktop-flex {
+    display: flex;
+  }
+  .d-desktop-inline-flex {
+    display: inline-flex;
+  }
+  .justify-desktop-start {
+    justify-content: flex-start;
+  }
+  .justify-desktop-center {
+    justify-content: center;
+  }
+  .justify-desktop-end {
+    justify-content: flex-end;
+  }
+  .justify-desktop-between {
+    justify-content: space-between;
+  }
+  .justify-desktop-around {
+    justify-content: space-around;
+  }
+  .justify-desktop-evenly {
+    justify-content: space-evenly;
+  }
+  .flex-desktop-row {
+    flex-direction: row;
+  }
+  .flex-desktop-column {
+    flex-direction: column;
+  }
+  .flex-desktop-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .flex-desktop-column-reverse {
+    flex-direction: column-reverse;
+  }
+  .align-desktop-start {
+    align-items: flex-start;
+  }
+  .align-desktop-end {
+    align-items: flex-end;
+  }
+  .align-desktop-center {
+    align-items: center;
+  }
+  .align-desktop-stretch {
+    align-items: stretch;
+  }
+  .align-desktop-baseline {
+    align-items: baseline;
+  }
+  .flex-desktop-wrap {
+    flex-wrap: wrap;
+  }
+  .flex-desktop-nowrap {
+    flex-wrap: nowrap;
+  }
+  .flex-desktop-wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+}

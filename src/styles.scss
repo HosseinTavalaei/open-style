@@ -29,3 +29,6 @@
 
 @include generate-responsive-spacing(margin, m);
 @include generate-responsive-spacing(padding, p);
+
+@include generate-flex-utilities;
+@include generate-responsive-flex-utilities;
