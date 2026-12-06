@@ -76,3 +76,34 @@ $flex-utilities: (
     )
   )
 );
+
+$typography-utilities: (
+  text-align:(
+    prefix: text,
+    values: (
+      left: left,
+      center: center,
+      right: right,
+      justify: justify 
+    )
+  ),
+  font-weight: (
+    prefix: fw,
+    values: (
+      normal: 400,
+      medium: 500,
+      semibold: 600,
+      bold: 700
+    )
+  ),
+
+  text-transform: (
+    prefix: text,
+    values: (
+      uppercase: uppercase,
+      lowercase: lowercase,
+      capitalize: capitalize,
+      none: none
+    )
+  )
+)

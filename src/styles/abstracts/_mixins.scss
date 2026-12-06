@@ -61,10 +61,12 @@
   }
 }
 
-@mixin generate-flex-utilities($breakpoint: null) {
-  $breakpoint-suffix: functions.get-breakpoint-suffix($breakpoint);
 
-  @each $prop, $config in variables.$flex-utilities {
+@mixin generate-utilities($utilities, $breakpoint: null) {
+   $validation: functions.validate-utility-map($utilities);
+   $breakpoint-suffix: functions.get-breakpoint-suffix($breakpoint);
+
+  @each $prop, $config in $utilities {
     $prefix: map.get($config, prefix);
     $values: map.get($config, values);
 
@@ -76,10 +78,11 @@
   }
 }
 
-@mixin generate-responsive-flex-utilities() {
-  @each $prop in map.keys(variables.$breakpoints) {
+@mixin generate-responsive-utilities($utilities) {
+   @each $prop in map.keys(variables.$breakpoints) {
     @include responsive($prop) {
-      @include generate-flex-utilities($prop);
+      @include generate-utilities($utilities, $prop);
     }
   }
 }
+

@@ -1112,3 +1112,165 @@
     flex-wrap: wrap-reverse;
   }
 }
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+.fw-normal {
+  font-weight: 400;
+}
+
+.fw-medium {
+  font-weight: 500;
+}
+
+.fw-semibold {
+  font-weight: 600;
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.text-lowercase {
+  text-transform: lowercase;
+}
+
+.text-capitalize {
+  text-transform: capitalize;
+}
+
+.text-none {
+  text-transform: none;
+}
+
+@media (min-width: 576px) {
+  .text-mobile-left {
+    text-align: left;
+  }
+  .text-mobile-center {
+    text-align: center;
+  }
+  .text-mobile-right {
+    text-align: right;
+  }
+  .text-mobile-justify {
+    text-align: justify;
+  }
+  .fw-mobile-normal {
+    font-weight: 400;
+  }
+  .fw-mobile-medium {
+    font-weight: 500;
+  }
+  .fw-mobile-semibold {
+    font-weight: 600;
+  }
+  .fw-mobile-bold {
+    font-weight: 700;
+  }
+  .text-mobile-uppercase {
+    text-transform: uppercase;
+  }
+  .text-mobile-lowercase {
+    text-transform: lowercase;
+  }
+  .text-mobile-capitalize {
+    text-transform: capitalize;
+  }
+  .text-mobile-none {
+    text-transform: none;
+  }
+}
+@media (min-width: 768px) {
+  .text-tablet-left {
+    text-align: left;
+  }
+  .text-tablet-center {
+    text-align: center;
+  }
+  .text-tablet-right {
+    text-align: right;
+  }
+  .text-tablet-justify {
+    text-align: justify;
+  }
+  .fw-tablet-normal {
+    font-weight: 400;
+  }
+  .fw-tablet-medium {
+    font-weight: 500;
+  }
+  .fw-tablet-semibold {
+    font-weight: 600;
+  }
+  .fw-tablet-bold {
+    font-weight: 700;
+  }
+  .text-tablet-uppercase {
+    text-transform: uppercase;
+  }
+  .text-tablet-lowercase {
+    text-transform: lowercase;
+  }
+  .text-tablet-capitalize {
+    text-transform: capitalize;
+  }
+  .text-tablet-none {
+    text-transform: none;
+  }
+}
+@media (min-width: 1200px) {
+  .text-desktop-left {
+    text-align: left;
+  }
+  .text-desktop-center {
+    text-align: center;
+  }
+  .text-desktop-right {
+    text-align: right;
+  }
+  .text-desktop-justify {
+    text-align: justify;
+  }
+  .fw-desktop-normal {
+    font-weight: 400;
+  }
+  .fw-desktop-medium {
+    font-weight: 500;
+  }
+  .fw-desktop-semibold {
+    font-weight: 600;
+  }
+  .fw-desktop-bold {
+    font-weight: 700;
+  }
+  .text-desktop-uppercase {
+    text-transform: uppercase;
+  }
+  .text-desktop-lowercase {
+    text-transform: lowercase;
+  }
+  .text-desktop-capitalize {
+    text-transform: capitalize;
+  }
+  .text-desktop-none {
+    text-transform: none;
+  }
+}
