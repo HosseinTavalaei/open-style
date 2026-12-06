@@ -1,0 +1,41 @@
+@use "sass:map";
+@use "sass:meta";
+@use "sass:math";
+@use "./variables";
+
+@function get-breakpoint($breakpoint) {
+  @if (not map.has-key(variables.$breakpoints, $breakpoint)) {
+    @error "Uknown breakpoint : #{$breakpoint}";
+  }
+
+  $res: map.get(variables.$breakpoints, $breakpoint);
+
+  @return $res;
+}
+
+@function get-breakpoint-suffix($breakpoint: null) {
+  $suffix: "";
+  @if $breakpoint != null {
+    $width: get-breakpoint($breakpoint);
+
+    $suffix: "#{$breakpoint}-";
+  }
+
+  @return $suffix;
+}
+
+@function get-spacing($step) {
+  @if meta.type-of($step) != "number" {
+    @error "$step must be a number.";
+  }
+
+  @if not math.is-unitless($step) {
+    @error "$step must be unitless.";
+  }
+
+  @if $step < 0 or math.floor($step) != $step {
+    @error "$step must be a non-negative integer.";
+  }
+
+  @return $step * variables.$spacing-unit;
+}
