@@ -2,6 +2,7 @@
 @use "sass:meta";
 @use "sass:math";
 @use "sass:string";
+@use "sass:list";
 @use "./variables";
 
 @function get-breakpoint($breakpoint) {
@@ -25,18 +26,24 @@
   @return $suffix;
 }
 
-@function get-spacing($step) {
-  @if meta.type-of($step) != "number" {
+@function validate-steps($steps: null) {
+  @if meta.type-of($steps) != "number" {
     @error "$step must be a number.";
   }
 
-  @if not math.is-unitless($step) {
+  @if not math.is-unitless($steps) {
     @error "$step must be unitless.";
   }
 
-  @if $step < 0 or math.floor($step) != $step {
+  @if $steps < 0 or math.floor($steps) != $steps {
     @error "$step must be a non-negative integer.";
   }
+
+  @return true;
+}
+
+@function get-spacing($step) {
+  $validate-step: validate-steps($step);
 
   @return $step * variables.$spacing-unit;
 }
@@ -75,4 +82,50 @@
   }
 
   @return true;
+}
+
+@function generate-spacing-values($steps: 5) {
+  $validate-step: validate-steps($steps);
+  $map: ();
+  @for $i from 0 through $steps {
+    $map: map.set($map, $i, get-spacing($i));
+  }
+  @return $map;
+}
+
+@function generate-spacing-utility-map($property, $prefix, $steps: 5) {
+  @if list.index(variables.$allowed-spacing-properties, $property) == null {
+    @error "Unknown spacing property: #{$property}. Use margin or padding.";
+  }
+
+  @if meta.type-of($prefix) != "string" {
+    @error "Prefix must be a string.";
+  }
+
+  @if string.length($prefix) == 0 {
+    @error "Prefix must not be empty.";
+  }
+
+  $prop-map: ();
+  $values: generate-spacing-values($steps);
+
+  $prop-map: map.set(
+    $prop-map,
+    $property,
+    (
+      prefix: $prefix,
+      values: $values,
+    )
+  );
+  @each $prop, $val in variables.$directions {
+    $prop-map: map.set(
+      $prop-map,
+      #{$property}-#{$val},
+      (
+        prefix: #{$prefix}#{$prop},
+        values: $values
+      )
+    );
+  }
+  @return $prop-map;
 }
